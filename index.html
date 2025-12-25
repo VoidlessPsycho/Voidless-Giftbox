@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Cozy Winter Track</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+        <h1>Happy Holidays!</h1>
+
+        <canvas id="track" width="800" height="600"></canvas>
+
+        <div class="controls">
+            <button onclick="toggleLap()">Start / Stop Lap</button>
+            <button onclick="toggleMusic()">🎧 Music</button>
+        </div>
+
+        <audio id="music" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+
+        <footer>from voidless :)</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
